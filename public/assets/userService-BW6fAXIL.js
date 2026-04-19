@@ -1,0 +1,1 @@
+import{m as e}from"./index-C9WPxjja.js";const a=s=>e.get("/users",{params:s}),o=s=>e.get(`/users/${s}`),u=s=>e.post("/users",s),p=(s,t)=>e.put(`/users/${s}`,t),c=s=>e.put("/users/profile/me",s);export{o as a,c as b,u as c,a as g,p as u};

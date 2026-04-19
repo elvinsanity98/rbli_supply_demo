@@ -1,0 +1,6 @@
+import{c,D as l,j as s,L as r}from"./index-C9WPxjja.js";import{H as d}from"./house-DcH0GeOj.js";/**
+ * @license lucide-react v0.441.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const m=c("ChevronRight",[["path",{d:"m9 18 6-6-6-6",key:"mthhwq"}]]),h={dashboard:"Dashboard",supplies:"Supplies",requisitions:"Requisitions",barcodes:"Barcode Manager",reports:"Reports",users:"Users",settings:"Settings",about:"About",profile:"Profile",notifications:"Notifications","audit-logs":"Audit Logs",new:"New",add:"Add",edit:"Edit",release:"Release Verification"};function f(){const t=l().pathname.split("/").filter(Boolean);return s.jsxs("nav",{className:"flex items-center gap-1 text-sm text-gray-500 mb-4",children:[s.jsx(r,{to:"/dashboard",className:"hover:text-primary-600",children:s.jsx(d,{className:"h-4 w-4"})}),t.map((e,a)=>{const o="/"+t.slice(0,a+1).join("/"),i=h[e]||(isNaN(e)?e:`#${e}`),n=a===t.length-1;return s.jsxs("span",{className:"flex items-center gap-1",children:[s.jsx(m,{className:"h-3 w-3"}),n?s.jsx("span",{className:"text-gray-900 dark:text-white font-medium",children:i}):s.jsx(r,{to:o,className:"hover:text-primary-600",children:i})]},o)})]})}export{f as B,m as C};

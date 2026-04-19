@@ -1,0 +1,1 @@
+import{j as r,s as o,t as e}from"./index-C9WPxjja.js";function S({status:a,className:t=""}){const s=o[a]||"bg-gray-100 text-gray-700";return r.jsx("span",{className:`badge ${s} ${t}`,children:e(a)})}export{S};

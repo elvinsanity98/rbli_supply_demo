@@ -1,0 +1,16 @@
+import{c as a,j as e,P as t}from"./index-C9WPxjja.js";import{B as r}from"./Breadcrumbs-h4fRVRik.js";import"./house-DcH0GeOj.js";/**
+ * @license lucide-react v0.441.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const l=a("Code",[["polyline",{points:"16 18 22 12 16 6",key:"z7tu5w"}],["polyline",{points:"8 6 2 12 8 18",key:"1eg1df"}]]);/**
+ * @license lucide-react v0.441.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const i=a("Database",[["ellipse",{cx:"12",cy:"5",rx:"9",ry:"3",key:"msslwz"}],["path",{d:"M3 5V19A9 3 0 0 0 21 19V5",key:"1wlel7"}],["path",{d:"M3 12A9 3 0 0 0 21 12",key:"mv7ke4"}]]);/**
+ * @license lucide-react v0.441.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const d=a("Globe",[["circle",{cx:"12",cy:"12",r:"10",key:"1mglay"}],["path",{d:"M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20",key:"13o1zl"}],["path",{d:"M2 12h20",key:"9i4pu4"}]]);function x(){return e.jsxs("div",{children:[e.jsx(r,{}),e.jsx("div",{className:"max-w-2xl mx-auto",children:e.jsxs("div",{className:"card text-center",children:[e.jsxs("div",{className:"h-20 w-20 rounded-2xl flex items-center justify-center mx-auto mb-6 overflow-hidden",children:[e.jsx("img",{src:"/logo.png",alt:"RBLI",className:"h-20 w-20 object-contain",onError:s=>{s.target.style.display="none",s.target.nextSibling&&(s.target.nextSibling.style.display="flex")}}),e.jsx("div",{style:{display:"none"},className:"h-20 w-20 bg-primary-600 rounded-2xl items-center justify-center",children:e.jsx(t,{className:"h-10 w-10 text-white"})})]}),e.jsx("h1",{className:"text-2xl font-bold",children:"RBLI Requisition & Supplies Inventory System"}),e.jsx("p",{className:"text-gray-500 mt-2",children:"Version 1.0.0"}),e.jsxs("div",{className:"mt-6 p-4 bg-primary-50 dark:bg-primary-900/20 rounded-xl",children:[e.jsx("p",{className:"text-lg font-semibold",children:"Developed by"}),e.jsx("p",{className:"text-2xl font-bold text-primary-600 dark:text-primary-400 mt-1",children:"ELVIN JHON"})]}),e.jsxs("div",{className:"mt-8 grid grid-cols-1 sm:grid-cols-3 gap-4 text-sm",children:[e.jsxs("div",{className:"p-4 bg-gray-50 dark:bg-gray-700/30 rounded-xl",children:[e.jsx(l,{className:"h-6 w-6 text-primary-500 mx-auto mb-2"}),e.jsx("p",{className:"font-medium",children:"Frontend"}),e.jsx("p",{className:"text-gray-500",children:"React.js + Tailwind CSS"})]}),e.jsxs("div",{className:"p-4 bg-gray-50 dark:bg-gray-700/30 rounded-xl",children:[e.jsx(d,{className:"h-6 w-6 text-primary-500 mx-auto mb-2"}),e.jsx("p",{className:"font-medium",children:"Backend"}),e.jsx("p",{className:"text-gray-500",children:"Node.js + Express.js"})]}),e.jsxs("div",{className:"p-4 bg-gray-50 dark:bg-gray-700/30 rounded-xl",children:[e.jsx(i,{className:"h-6 w-6 text-primary-500 mx-auto mb-2"}),e.jsx("p",{className:"font-medium",children:"Database"}),e.jsx("p",{className:"text-gray-500",children:"PostgreSQL + Prisma"})]})]}),e.jsx("p",{className:"mt-8 text-sm text-gray-400",children:"© 2026 All Rights Reserved"})]})})]})}export{x as default};

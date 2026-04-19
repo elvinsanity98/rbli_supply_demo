@@ -1,0 +1,1 @@
+import{m as p}from"./index-C9WPxjja.js";const o=s=>p.get("/supplies",{params:s}),u=s=>p.get(`/supplies/${s}`),l=s=>p.post("/supplies",s),a=(s,e)=>p.put(`/supplies/${s}`,e),c=s=>p.delete(`/supplies/${s}`),i=s=>p.post("/supplies/stock-adjustment",s),n=()=>p.get("/supplies/export",{responseType:"blob"});export{u as a,l as c,c as d,n as e,o as g,i as s,a as u};
